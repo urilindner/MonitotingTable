@@ -1,4 +1,10 @@
 def find_interface(ip_parts, routing_table):
+    """
+    find where to send the messege
+    :param ip_parts:
+    :param routing_table:
+    :return:
+    """
     interface = None
 
     for row in reversed(routing_table):
